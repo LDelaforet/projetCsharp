@@ -1,0 +1,42 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ProjetCsharp
+{
+    internal class Book
+    {
+        private int id;
+        private string name;
+        private Author author;
+        private string isbn;
+        private int publishYear;
+        private Type type;
+        private Shelf shelf;
+        private bool available;
+        private string coverURL;
+        public Book(int id, string name, Author author, string isbn, int publishYear, Type type, Shelf shelf, bool available, string coverURL) {
+            this.id = id;
+            this.name = name;
+            this.author = author;
+            this.isbn = isbn;
+            this.publishYear = publishYear;
+            this.type = type;
+            this.shelf = shelf;
+            this.available = available;
+            this.coverURL = coverURL;
+        }
+    }
+}
+
+// Book
+// |
+// |-Id [Int - Not Null;Primary Key]
+// |-Title [String - Not Null]
+// |-Author [String - Not Null] (FK Author:ID)
+// |-ISBN [String - Not Null]
+// |-PublishYear [Int - Not Null]
+// |-Type [Int - Not Null] (FK Type:ID)
+// |-Shelf [Int] (FK Shelf:ID)
+// |-Available [Bool - Not Null]
+// |-CoverURL [String]

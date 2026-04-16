@@ -1,0 +1,100 @@
+﻿using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
+
+namespace ProjetCsharp
+{
+    public partial class MainForm : Form
+    {
+        private string? _connectionString;
+        List<Book> books = new List<Book>();
+
+        public MainForm()
+        {
+            InitializeComponent();
+            _connectionString = $"Server=127.0.0.1;Port=3306;Database=library;Uid=root;Pwd=;";
+
+            Aisle aisle1 = new Aisle(1, "Aisle 1");
+            Shelf shelf1 = new Shelf(1, aisle1, 1);
+            books.Add(new Book(1, "Book 1", new Author(1, "Author 1"), "ISBN1", 2020, new Type(1, "Type 1"), shelf1, true, "https://example.com/cover1.jpg"));
+            BooksDataGrid.DataSource = books;
+        }
+
+        public MainForm(string connectionString) : this()
+        {
+            _connectionString = connectionString;
+        }
+
+        public void SetConnectionString(string connectionString)
+        {
+            _connectionString = connectionString;
+        }
+
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+
+            if (string.IsNullOrWhiteSpace(_connectionString))
+            {
+                using var dbConnectForm = new DBConnectForm();
+                dbConnectForm.ShowDialog(this);
+            }
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+        }
+
+     public void FillBooks(string? query = null, string? queryType = null)
+        {
+            if (string.IsNullOrWhiteSpace(_connectionString))
+            {
+                throw new InvalidOperationException("Connection string not set.");
+            }
+
+            var csb = new global::MySql.Data.MySqlClient.MySqlConnectionStringBuilder(_connectionString);
+            var dbMgr = new DBManager(
+                csb.Server,
+                csb.Port.ToString(),
+                csb.Database,
+                csb.UserID,
+                csb.Password);
+
+            var all = dbMgr.GetBooks();
+            IEnumerable<Book> filtered = all;
+
+            if (!string.IsNullOrWhiteSpace(query) && !string.IsNullOrWhiteSpace(queryType))
+            {
+                switch (queryType.Trim().ToLowerInvariant())
+                {
+                    case "title":
+                    case "name":
+                        filtered = all.Where(b => b.Name != null && b.Name.Contains(query, StringComparison.OrdinalIgnoreCase));
+                        break;
+                    case "author":
+                        filtered = all.Where(b => b.Author != null && b.Author.ToString().Contains(query, StringComparison.OrdinalIgnoreCase));
+                        break;
+                    case "isbn":
+                        filtered = all.Where(b => b.Isbn != null && b.Isbn.Contains(query, StringComparison.OrdinalIgnoreCase));
+                        break;
+                    case "year":
+                    case "publishyear":
+                        if (int.TryParse(query, out int year))
+                            filtered = all.Where(b => b.PublishYear == year);
+                        break;
+                    case "available":
+                        if (bool.TryParse(query, out bool available))
+                            filtered = all.Where(b => b.Available == available);
+                        break;
+                }
+            }
+
+            books = filtered.ToList();
+            BooksDataGrid.DataSource = null;
+            BooksDataGrid.DataSource = books;
+        }
+    }
+}

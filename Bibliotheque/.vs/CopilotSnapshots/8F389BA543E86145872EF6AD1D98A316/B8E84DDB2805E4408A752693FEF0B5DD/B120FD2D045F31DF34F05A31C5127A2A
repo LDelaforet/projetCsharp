@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ProjetCsharp
+{
+    internal class Author
+    {
+        private int id;
+        private string name;
+        public Author(int id, string name) {
+            this.id = id;
+            this.name = name;
+        }
+    }
+}
+
+// Author
+// |
+// |-Id [Int - Not Null;Primary Key]
+// |-Name [String - Not Null]

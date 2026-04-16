@@ -1,0 +1,38 @@
+﻿using System;
+public class Book
+{
+    public int Id { get; init; }
+    public string Name { get; init; }
+    public Author Author { get; init; }
+    public string Isbn { get; init; }
+    public int PublishYear { get; init; }
+    public Type Type { get; init; }
+    public Shelf Shelf { get; init; }
+    public bool Available { get; init; }
+    public string CoverURL { get; init; }
+
+    public Book(int id, string name, Author author, string isbn, int publishYear, Type type, Shelf shelf, bool available, string coverURL)
+    {
+        Id = id;
+        Name = name;
+        Author = author;
+        Isbn = isbn;
+        PublishYear = publishYear;
+        Type = type;
+        Shelf = shelf;
+        Available = available;
+        CoverURL = coverURL;
+    }
+}
+
+// Book
+// |
+// |-Id [Int - Not Null;Primary Key]
+// |-Title [String - Not Null]
+// |-Author [String - Not Null] (FK Author:ID)
+// |-ISBN [String - Not Null]
+// |-PublishYear [Int - Not Null]
+// |-Type [Int - Not Null] (FK Type:ID)
+// |-Shelf [Int] (FK Shelf:ID)
+// |-Available [Bool - Not Null]
+// |-CoverURL [String]

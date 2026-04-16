@@ -1,0 +1,46 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+
+namespace ProjetCsharp {
+    public partial class DBConnectForm : Form
+    {
+        public DBConnectForm() {
+            InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (IPTextBox.Text == "") {
+                System.Windows.Forms.MessageBox.Show("Veuillez entrer une IP", "Erreur de saisie", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else if (PortTextBox.Text == "") {
+                System.Windows.Forms.MessageBox.Show("Veuillez entrer un port", "Erreur de saisie", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else if (UserTextBox.Text == "") {
+                System.Windows.Forms.MessageBox.Show("Veuillez entrer un nom d'utilisateur", "Erreur de saisie", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else if (PasswordTextBox.Text == "") {
+                System.Windows.Forms.MessageBox.Show("Veuillez entrer un mot de passe", "Erreur de saisie", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else if (DatabaseTextBox.Text == "") {
+                System.Windows.Forms.MessageBox.Show("Veuillez entrer un nom de base de données", "Erreur de saisie", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            else {
+                string connectionString = $"Server={IPTextBox.Text};Port={PortTextBox.Text};User Id={UserTextBox.Text};Password={PasswordTextBox.Text};Database={DatabaseTextBox.Text};";
+                MainForm mainForm = new MainForm(connectionString);
+                mainForm.Show();
+                this.Hide();
+            }
+        }
+
+        private void DBConnectForm_Load(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+public class Type {
+    private int id;
+    private string name;
+    public Type(int id, string name) {
+        this.id = id;
+        this.name = name;
+    }
+}
+
+// Type
+// |
+// |-Id [Int - Not Null;Primary Key]
+// |-Name [String - Not Null]

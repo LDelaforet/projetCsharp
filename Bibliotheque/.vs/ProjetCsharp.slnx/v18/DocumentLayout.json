@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\addbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:addbook.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\aisle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:aisle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\dbconnectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:dbconnectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\projetcsharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:projetcsharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|c:\\users\\leo\\documents\\cours\\b2\\csharp\\projetcsharp\\shelf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8D3697-5677-0525-6E11-0C5F7C2D36D0}|ProjetCsharp.csproj|solutionrelative:shelf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAA7wPAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:50:25.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddBook.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\AddBook.cs",
+              "RelativeDocumentMoniker": "AddBook.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\AddBook.cs",
+              "RelativeToolTip": "AddBook.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T14:24:38.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwEMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:50:25.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\MainForm.cs [Conception]",
+              "RelativeToolTip": "MainForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T15:25:46.816Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddBook.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\AddBook.Designer.cs",
+              "RelativeDocumentMoniker": "AddBook.Designer.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\AddBook.Designer.cs",
+              "RelativeToolTip": "AddBook.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T15:08:39.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddBook.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\AddBook.cs",
+              "RelativeDocumentMoniker": "AddBook.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\AddBook.cs [Conception]",
+              "RelativeToolTip": "AddBook.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T14:21:33.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Author.cs",
+              "RelativeDocumentMoniker": "Author.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Author.cs",
+              "RelativeToolTip": "Author.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T13:43:59.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Shelf.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Shelf.cs",
+              "RelativeDocumentMoniker": "Shelf.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Shelf.cs",
+              "RelativeToolTip": "Shelf.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIBJwBQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T14:07:59.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Aisle.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Aisle.cs",
+              "RelativeDocumentMoniker": "Aisle.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Aisle.cs",
+              "RelativeToolTip": "Aisle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T14:13:57.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Type.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Type.cs",
+              "RelativeDocumentMoniker": "Type.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Type.cs",
+              "RelativeToolTip": "Type.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBJwBEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T13:44:02.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DBConnectForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\DBConnectForm.cs",
+              "RelativeDocumentMoniker": "DBConnectForm.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\DBConnectForm.cs [Conception]",
+              "RelativeToolTip": "DBConnectForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:51:56.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProjetCsharp.csproj",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\ProjetCsharp.csproj",
+              "RelativeDocumentMoniker": "ProjetCsharp.csproj",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\ProjetCsharp.csproj",
+              "RelativeToolTip": "ProjetCsharp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T11:17:47.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DBManager.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\DBManager.cs",
+              "RelativeDocumentMoniker": "DBManager.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\DBManager.cs",
+              "RelativeToolTip": "DBManager.cs",
+              "ViewState": "AgIAANcBAAAAAAAAAIBQwJQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T15:25:43.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Book.cs",
+              "RelativeDocumentMoniker": "Book.cs",
+              "ToolTip": "C:\\Users\\Leo\\Documents\\Cours\\B2\\csharp\\ProjetCsharp\\Book.cs",
+              "RelativeToolTip": "Book.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBIwCUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T15:25:42.506Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

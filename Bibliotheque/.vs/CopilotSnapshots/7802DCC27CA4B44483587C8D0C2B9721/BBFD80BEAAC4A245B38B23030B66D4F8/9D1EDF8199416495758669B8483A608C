@@ -1,0 +1,43 @@
+﻿using System;
+using System.Data;
+using MySql.Data.MySqlClient; // Assurez-vous d'avoir installé le package NuGet MySql.Data ou MySqlConnector
+
+public class DBManager
+{
+	private MySqlConnection connection;
+	private string connectionString;
+
+	// Constructeur pour configurer la connexion
+	public DBManager(string server, string database, string username, string password)
+	{
+		connectionString = $"Server={server};Database={database};Uid={username};Pwd={password};";
+		connection = new MySqlConnection(connectionString);
+	}
+
+	// Fonction pour se connecter à la base de données
+	public void Connect()
+	{
+		try
+		{
+			if (connection.State == ConnectionState.Closed)
+			{
+				connection.Open();
+				Console.WriteLine("Connexion à la base de données réussie.");
+			}
+		}
+		catch (Exception ex)
+		{
+			Console.WriteLine($"Erreur lors de la connexion : {ex.Message}");
+		}
+	}
+
+	// Optionnel : Fonction pour se déconnecter
+	public void Disconnect()
+	{
+		if (connection != null && connection.State == ConnectionState.Open)
+		{
+			connection.Close();
+			Console.WriteLine("Déconnexion réussie.");
+		}
+	}
+}

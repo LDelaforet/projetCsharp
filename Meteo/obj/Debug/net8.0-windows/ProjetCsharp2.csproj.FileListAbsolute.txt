@@ -1,0 +1,16 @@
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\bin\Debug\net8.0-windows\ProjetCsharp2.exe
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\bin\Debug\net8.0-windows\ProjetCsharp2.deps.json
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\bin\Debug\net8.0-windows\ProjetCsharp2.runtimeconfig.json
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\bin\Debug\net8.0-windows\ProjetCsharp2.dll
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\bin\Debug\net8.0-windows\ProjetCsharp2.pdb
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.Form1.resources
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.csproj.GenerateResource.cache
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.AssemblyInfoInputs.cache
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.AssemblyInfo.cs
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.csproj.CoreCompileInputs.cache
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.dll
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\refint\ProjetCsharp2.dll
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.pdb
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ProjetCsharp2.genruntimeconfig.cache
+C:\Users\Leo\Documents\Cours\B2\csharp\ProjetCsharp2\obj\Debug\net8.0-windows\ref\ProjetCsharp2.dll

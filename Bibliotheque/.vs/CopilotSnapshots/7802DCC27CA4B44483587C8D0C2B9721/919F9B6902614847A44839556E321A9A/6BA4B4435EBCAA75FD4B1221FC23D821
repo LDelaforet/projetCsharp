@@ -1,0 +1,33 @@
+﻿namespace ProjetCsharp
+{
+    public partial class MainForm : Form
+    {
+        private readonly string? _connectionString;
+
+        public MainForm()
+        {
+            InitializeComponent();
+        }
+
+        public MainForm(string connectionString) : this()
+        {
+            _connectionString = connectionString;
+        }
+
+        public void SetConnectionString(string connectionString)
+        {
+            _connectionString = connectionString;
+        }
+
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+
+            if (string.IsNullOrWhiteSpace(_connectionString))
+            {
+                using var dbConnectForm = new DBConnectForm();
+                dbConnectForm.ShowDialog(this);
+            }
+        }
+    }
+}

@@ -1,0 +1,26 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+
+namespace ProjetCsharp
+{
+    public partial class AddBook : Form
+    {
+        public List<Author> authorList = new List<Author>();
+        public List<Shelf> shelfList =  new List<Shelf>();
+        public List<Type> typeList = new List<Type>();
+
+        public AddBook()
+        {
+            InitializeComponent();
+        }
+
+        public void UpdateAuthorList() {
+            
+        }
+    }
+}

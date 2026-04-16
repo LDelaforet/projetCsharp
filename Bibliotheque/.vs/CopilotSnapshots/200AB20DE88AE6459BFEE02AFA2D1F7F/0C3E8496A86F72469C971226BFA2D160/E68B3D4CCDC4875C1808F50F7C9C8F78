@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+public class Shelf{
+    private int id;
+    private Aisle aisle;
+    private int Number;
+    public Shelf(int id, Aisle aisle, int number) {
+        this.id = id;
+        this.aisle = aisle;
+        this.Number = number;
+    }
+}
+
+// Shelf                                                                                          -
+// |
+// |-Id [Int - Not Null;Primary Key]
+// |-Aisle [Int - Not Null] (FK Aisle:ID)
+// |-Number [Int - Not Null]

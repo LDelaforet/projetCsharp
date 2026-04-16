@@ -1,0 +1,245 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+
+namespace ProjetCsharp
+{
+    public partial class AddBook : Form
+    {
+        public List<Author> authorList = new List<Author>();
+        public List<Shelf> shelfList = new List<Shelf>();
+        public List<Type> typeList = new List<Type>();
+        public List<Aisle> aisleList = new List<Aisle>();
+        public DBManager dbMgr;
+
+        private string? _connectionString;
+
+        public AddBook()
+        {
+            InitializeComponent();
+        }
+
+        public AddBook(string connectionString) : this()
+        {
+            _connectionString = connectionString;
+            dbMgr = CreateDbManager();
+            UpdateAllLists();
+        }
+
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+
+            if (Controls["TypeComboBox"] is ComboBox typeCb)
+            {
+                typeCb.SelectedIndexChanged -= TypeComboBox_SelectedIndexChanged;
+                typeCb.SelectedIndexChanged += TypeComboBox_SelectedIndexChanged;
+            }
+
+            if (Controls["AisleComboBox"] is ComboBox aisleCb)
+            {
+                AisleComboBox_SelectedIndexChanged(aisleCb, EventArgs.Empty);
+                aisleCb.SelectedIndexChanged -= AisleComboBox_SelectedIndexChanged;
+                aisleCb.SelectedIndexChanged += AisleComboBox_SelectedIndexChanged;
+            }
+        }
+
+        public void SetConnectionString(string connectionString)
+        {
+            _connectionString = connectionString;
+        }
+
+        private DBManager CreateDbManager()
+        {
+            if (string.IsNullOrWhiteSpace(_connectionString))
+            {
+                throw new InvalidOperationException("Connection string not set.");
+            }
+
+            var csb = new global::MySql.Data.MySqlClient.MySqlConnectionStringBuilder(_connectionString);
+            return new DBManager(csb.Server, csb.Port.ToString(), csb.Database, csb.UserID, csb.Password);
+        }
+
+        public void UpdateAuthorList()
+        {
+            authorList = dbMgr.GetAuthors();
+            authorList.Add(new Author(999, "Ajouter un nouvel auteur"));
+            ApplyDataSourceIfExists("AuthorComboBox", authorList);
+        }
+
+        public void UpdateTypeList()
+        {
+            typeList = dbMgr.GetTypes();
+            typeList.Add(new Type(999, "Ajouter un nouveau type"));
+            ApplyDataSourceIfExists("TypeComboBox", typeList);
+        }
+
+        public void UpdateAisleList()
+        {
+            aisleList = dbMgr.GetAisles();
+            aisleList.Add(new Aisle(999, "Ajouter une nouvelle aile"));
+            ApplyDataSourceIfExists("AisleComboBox", aisleList);
+        }
+
+        public void UpdateAllLists()
+        {
+            UpdateAuthorList();
+            UpdateTypeList();
+            UpdateAisleList();
+        }
+
+        private void AuthorComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (AuthorComboBox.SelectedItem is not Author selected) return;
+            if (!string.Equals(selected.Name, "Ajouter un nouvel auteur", StringComparison.OrdinalIgnoreCase)) return;
+            if (dbMgr == null) return;
+
+            string? name = PromptForText("Ajouter un auteur", "Nom de l'auteur :");
+            if (string.IsNullOrWhiteSpace(name))
+            {
+                AuthorComboBox.SelectedIndex = 0;
+                return;
+            }
+
+            try
+            {
+                int newId = InsertAuthor(name.Trim());
+                UpdateAuthorList();
+                var idx = authorList.FindIndex(a => a.Id == newId);
+                if (idx >= 0) AuthorComboBox.SelectedIndex = idx;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Erreur ajout auteur", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                AuthorComboBox.SelectedIndex = 0;
+            }
+        }
+
+        private void TypeComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (Controls["TypeComboBox"] is not ComboBox cb) return;
+            if (cb.SelectedItem is not Type selected) return;
+            if (!string.Equals(selected.Name, "Ajouter un nouveau type", StringComparison.OrdinalIgnoreCase)) return;
+            if (dbMgr == null) return;
+
+            string? name = PromptForText("Ajouter un type", "Nom du type :");
+            if (string.IsNullOrWhiteSpace(name))
+            {
+                cb.SelectedIndex = 0;
+                return;
+            }
+
+            try
+            {
+                int newId = InsertType(name.Trim());
+                UpdateTypeList();
+                var idx = typeList.FindIndex(t => t.Id == newId);
+                if (idx >= 0) cb.SelectedIndex = idx;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Erreur ajout type", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                cb.SelectedIndex = 0;
+            }
+        }
+
+        private void AisleComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (Controls["AisleComboBox"] is not ComboBox cb) return;
+            if (cb.SelectedItem is not Aisle selected) return;
+            if (!string.Equals(selected.Name, "Ajouter une nouvelle aile", StringComparison.OrdinalIgnoreCase)) return;
+            if (dbMgr == null) return;
+
+            string? name = PromptForText("Ajouter une aile", "Nom de l'aile :");
+            if (string.IsNullOrWhiteSpace(name))
+            {
+                cb.SelectedIndex = 0;
+                return;
+            }
+
+            try
+            {
+                int newId = InsertAisle(name.Trim());
+                UpdateAisleList();
+                var idx = aisleList.FindIndex(a => a.Id == newId);
+                if (idx >= 0) cb.SelectedIndex = idx;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Erreur ajout aile", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                cb.SelectedIndex = 0;
+            }
+        }
+
+        private int InsertAuthor(string authorName)
+        {
+            using var conn = new global::MySql.Data.MySqlClient.MySqlConnection(_connectionString);
+            conn.Open();
+            using var cmd = conn.CreateCommand();
+            cmd.CommandText = "INSERT INTO author (Name) VALUES (@name); SELECT LAST_INSERT_ID();";
+            cmd.Parameters.AddWithValue("@name", authorName);
+            object? res = cmd.ExecuteScalar();
+            return Convert.ToInt32(res);
+        }
+
+        private int InsertType(string typeName)
+        {
+            using var conn = new global::MySql.Data.MySqlClient.MySqlConnection(_connectionString);
+            conn.Open();
+            using var cmd = conn.CreateCommand();
+            cmd.CommandText = "INSERT INTO type (Name) VALUES (@name); SELECT LAST_INSERT_ID();";
+            cmd.Parameters.AddWithValue("@name", typeName);
+            object? res = cmd.ExecuteScalar();
+            return Convert.ToInt32(res);
+        }
+
+        private int InsertAisle(string aisleName)
+        {
+            using var conn = new global::MySql.Data.MySqlClient.MySqlConnection(_connectionString);
+            conn.Open();
+            using var cmd = conn.CreateCommand();
+            cmd.CommandText = "INSERT INTO aisle (Name) VALUES (@name); SELECT LAST_INSERT_ID();";
+            cmd.Parameters.AddWithValue("@name", aisleName);
+            object? res = cmd.ExecuteScalar();
+            return Convert.ToInt32(res);
+        }
+
+        private static string? PromptForText(string title, string label)
+        {
+            using var form = new Form();
+            form.Text = title;
+            form.FormBorderStyle = FormBorderStyle.FixedDialog;
+            form.StartPosition = FormStartPosition.CenterParent;
+            form.MinimizeBox = false;
+            form.MaximizeBox = false;
+            form.ShowInTaskbar = false;
+            form.ClientSize = new Size(420, 140);
+
+            var lbl = new Label { Left = 12, Top = 12, Width = 396, Text = label };
+            var tb = new TextBox { Left = 12, Top = 40, Width = 396 };
+            var ok = new Button { Text = "OK", Left = 252, Width = 75, Top = 80, DialogResult = DialogResult.OK };
+            var cancel = new Button { Text = "Annuler", Left = 333, Width = 75, Top = 80, DialogResult = DialogResult.Cancel };
+
+            form.Controls.AddRange(new Control[] { lbl, tb, ok, cancel });
+            form.AcceptButton = ok;
+            form.CancelButton = cancel;
+
+            return form.ShowDialog() == DialogResult.OK ? tb.Text : null;
+        }
+
+        private void ApplyDataSourceIfExists<T>(string controlName, List<T> data)
+        {
+            if (!this.Controls.ContainsKey(controlName)) return;
+            if (this.Controls[controlName] is not ComboBox cb) return;
+
+            cb.DataSource = null;
+            cb.DisplayMember = "Name";
+            cb.ValueMember = "Id";
+            cb.DataSource = data;
+        }
+    }
+}

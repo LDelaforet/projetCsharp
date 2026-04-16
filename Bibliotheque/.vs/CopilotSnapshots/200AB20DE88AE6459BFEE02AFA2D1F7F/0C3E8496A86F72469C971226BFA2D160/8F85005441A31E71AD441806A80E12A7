@@ -1,0 +1,58 @@
+﻿using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
+
+namespace ProjetCsharp
+{
+    public partial class MainForm : Form
+    {
+        private string? _connectionString;
+        List<Book> books = new List<Book>();
+
+        public MainForm()
+        {
+            InitializeComponent();
+            _connectionString = $"Server=127.0.0.1;Port=3306;Database=library;Uid=root;Pwd=;";
+
+            Aisle aisle1 = new Aisle(1, "Aisle 1");
+            Shelf shelf1 = new Shelf(1, aisle1, 1);
+            books.Add(new Book(1, "Book 1", new Author(1, "Author 1"), "ISBN1", 2020, new Type(1, "Type 1"), shelf1, true, "https://example.com/cover1.jpg"));
+            BooksDataGrid.DataSource = books;
+        }
+
+        public MainForm(string connectionString) : this()
+        {
+            _connectionString = connectionString;
+        }
+
+        public void SetConnectionString(string connectionString)
+        {
+            _connectionString = connectionString;
+        }
+
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+
+            if (string.IsNullOrWhiteSpace(_connectionString))
+            {
+                using var dbConnectForm = new DBConnectForm();
+                dbConnectForm.ShowDialog(this);
+            }
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+        }
+
+      extern public void FillBooks(string? query = null, string? queryType = null){
+            if (query == null || queryType == null)
+            { }
+            else 
+            { }
+      }
+    }
+}

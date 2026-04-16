@@ -1,0 +1,93 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+
+namespace ProjetCsharp
+{
+    public partial class AddBook : Form
+    {
+        public List<Author> authorList = new List<Author>();
+        public List<Shelf> shelfList = new List<Shelf>();
+        public List<Type> typeList = new List<Type>();
+        public List<Aisle> aisleList = new List<Aisle>();
+        public DBManager dbMgr;
+
+        private string? _connectionString;
+
+        public AddBook()
+        {
+            InitializeComponent();
+        }
+
+        public AddBook(string connectionString) : this()
+        {
+            _connectionString = connectionString;
+            dbMgr = CreateDbManager();
+            UpdateAllLists();
+        }
+
+        public void SetConnectionString(string connectionString)
+        {
+            _connectionString = connectionString;
+        }
+
+        private DBManager CreateDbManager()
+        {
+            if (string.IsNullOrWhiteSpace(_connectionString))
+            {
+                throw new InvalidOperationException("Connection string not set.");
+            }
+
+            var csb = new global::MySql.Data.MySqlClient.MySqlConnectionStringBuilder(_connectionString);
+            return new DBManager(csb.Server, csb.Port.ToString(), csb.Database, csb.UserID, csb.Password);
+        }
+
+        public void UpdateAuthorList()
+        {
+            authorList = dbMgr.GetAuthors();
+            authorList.Add(new Author(999, "Ajouter un nouvel auteur"));
+            ApplyDataSourceIfExists("AuthorComboBox", authorList);
+        }
+
+        public void UpdateTypeList()
+        {
+            typeList = dbMgr.GetTypes();
+            typeList.Add(new Type(999, "Ajouter un nouveau type"));
+            ApplyDataSourceIfExists("TypeComboBox", typeList);
+        }
+
+        public void UpdateAisleList()
+        {
+            aisleList = dbMgr.GetAisles();
+            aisleList.Add(new Aisle(999, "Ajouter une nouvelle aile"));
+            ApplyDataSourceIfExists("AisleComboBox", aisleList);
+        }
+
+        public void UpdateAllLists()
+        {
+            UpdateAuthorList();
+            UpdateTypeList();
+            UpdateAisleList();
+        }
+
+        private void AuthorComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ApplyDataSourceIfExists<T>(string controlName, List<T> data)
+        {
+            if (!this.Controls.ContainsKey(controlName)) return;
+            if (this.Controls[controlName] is not ComboBox cb) return;
+
+            cb.DataSource = null;
+            cb.DisplayMember = "Name";
+            cb.ValueMember = "Id";
+            cb.DataSource = data;
+        }
+    }
+}
